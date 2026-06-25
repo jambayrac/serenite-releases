@@ -1,0 +1,2 @@
+# serenite-releases
+APK repository
